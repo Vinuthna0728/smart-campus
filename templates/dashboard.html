@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Welcome {{ user }}</h2>
+
+<div class="row mt-4">
+    <div class="col">
+        <a href="/create" class="btn btn-primary w-100">Create Request</a>
+    </div>
+
+    <div class="col">
+        <a href="/requests" class="btn btn-info w-100">My Requests</a>
+    </div>
+
+    {% if role == "admin" %}
+    <div class="col">
+        <a href="/admin" class="btn btn-warning w-100">Admin Panel</a>
+    </div>
+    {% endif %}
+</div>
+
+{% endblock %}

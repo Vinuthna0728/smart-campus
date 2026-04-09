@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="text-center mt-5">
+    <h1>Smart Campus Service Hub</h1>
+    <img src="{{ url_for('static', filename='images/campus.png') }}" width="120">
+    <br><br>
+    <a href="/login" class="btn btn-primary">Login</a>
+</div>
+
+{% endblock %}

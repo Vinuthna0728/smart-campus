@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Admin Panel</h3>
+
+<table class="table">
+<tr>
+    <th>ID</th>
+    <th>User</th>
+    <th>Title</th>
+    <th>Status</th>
+    <th>Action</th>
+</tr>
+
+{% for row in data %}
+<tr>
+    <td>{{ row[0] }}</td>
+    <td>{{ row[1] }}</td>
+    <td>{{ row[2] }}</td>
+    <td>{{ row[6] }}</td>
+    <td>
+        <a href="/update/{{ row[0] }}/Approved">Approve</a> |
+        <a href="/update/{{ row[0] }}/Resolved">Resolve</a>
+    </td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}
